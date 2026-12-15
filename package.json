@@ -7,10 +7,19 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "lint:html": "html-validate index.html"
+    "lint:html": "html-validate index.html",
+    "prepare": "simple-git-hooks"
+  },
+  "simple-git-hooks": {
+    "pre-commit": "npx lint-staged"
+  },
+  "lint-staged": {
+    "*.html": "html-validate"
   },
   "devDependencies": {
     "html-validate": "^11.4.0",
+    "lint-staged": "^16.4.0",
+    "simple-git-hooks": "^2.14.0",
     "vite": "^8.4.3"
   }
 }
