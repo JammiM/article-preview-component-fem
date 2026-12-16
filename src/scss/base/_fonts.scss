@@ -1,0 +1,20 @@
+/* manrope-500 - latin */
+@font-face {
+  font-display: swap;
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 500;
+  src:
+    url("../../assets/fonts/manrope-v23-latin-500.woff2") format("woff2"),
+    url("../../assets/fonts/manrope-v23-latin-500.ttf") format("truetype");
+}
+// /* manrope-700 - latin */
+@font-face {
+  font-display: swap;
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 700;
+  src:
+    url("../../assets/fonts/manrope-v23-latin-700.woff2") format("woff2"),
+    url("../../assets/fonts/manrope-v23-latin-700.ttf") format("truetype");
+}
